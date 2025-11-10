@@ -1,0 +1,79 @@
+@import url("https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+}
+
+.qr-card {
+
+  background-color: #ffffff;
+  border-radius: 20px;
+
+  .qr-image{
+    margin: 16px 16px 0px 16px;
+
+  }
+}
+
+.qr-content {
+  display: grid;
+  grid-template-columns: repeat(1, 1fr);
+  margin: 24px 16px 40px 16px;
+
+  h1 {
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 22px;
+    line-height: 100%;
+    letter-spacing: 0px;
+    text-align: center;
+    margin-bottom: 16px;
+    color: #1F314F;
+  }
+
+  P {
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 15px;
+    line-height: 100%;
+    letter-spacing: 0.19px;
+    text-align: center;
+    color: #7D889E;
+  }
+}
+
+.qr-image {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #2c7dfa;
+  padding: 64px;
+  border-radius: 10px;
+}
+
+body {
+  background-color: #d5e1ef;
+margin: auto;
+  font-family: "Outfit", sans-serif;
+}
+
+@media (width <= 768px) {
+  .container {
+    margin: 85px 27px;
+  }
+}
+
+@media (width >= 768px) {
+    .container {
+        margin: 152px 560px 152px 560px;
+    }
+}
